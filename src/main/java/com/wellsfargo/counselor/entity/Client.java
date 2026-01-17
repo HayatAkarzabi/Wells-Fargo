@@ -15,8 +15,8 @@ public class Client {
     @Column(unique = true, nullable = false)
     private int id;
     @Column(nullable = false)
-    private String UserName;
-    @Column(nullable = false)
+    private String userName;
     @ManyToOne
+    @JoinColumn(name = "advisor_id",nullable = false)
     private Advisor Advisor;
 }

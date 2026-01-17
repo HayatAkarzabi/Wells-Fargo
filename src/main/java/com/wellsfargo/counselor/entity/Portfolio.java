@@ -13,7 +13,6 @@ public class Portfolio {
     @Id
     @GeneratedValue
     private long id;
-    @Column(nullable = false)
-    @ManyToOne
+    @OneToOne
     private Client client;
 }

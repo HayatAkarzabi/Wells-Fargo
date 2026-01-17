@@ -16,8 +16,8 @@ public class Securities {
     @Id
     @GeneratedValue
     private int id;
-    @Column(nullable = false)
     @ManyToOne
+    @JoinColumn(name = "id",nullable = false)
     private Portfolio portfolio;
     private String name;
     private String category;
